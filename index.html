@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Resources Portal - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Consistent Sidebar Navigation (Visible on Desktop/Tablet) -->
+        <aside class="sidebar" aria-label="Main Navigation">
+            <div class="sidebar-item">
+                <a href="index.html" class="sidebar-item-active" aria-current="page" title="Home">
+                    <i class="fas fa-home"></i>
+                </a>
+            </div>
+            <!-- Links for courses (Optional, since they are also in main content) -->
+            <div class="sidebar-item"><a href="jee.html" title="JEE"><i class="fas fa-flask"></i></a></div>
+            <div class="sidebar-item"><a href="neet.html" title="NEET"><i class="fas fa-dna"></i></a></div>
+            <div class="sidebar-item"><a href="pcm.html" title="PCM"><i class="fas fa-calculator"></i></a></div>
+            <div class="sidebar-item"><a href="pcb.html" title="PCB"><i class="fas fa-microscope"></i></a></div>
+        </aside>
+
+        <div class="main-content-wrapper">
+            <!-- Header for Mobile Fallback -->
+            <header class="main-header">
+                <div class="header-inner">
+                    <h1 class="site-title">Exam Sphere</h1>
+                    <!-- Top Navigation (Mobile/Small Screen) -->
+                    <nav class="top-nav" aria-label="Course Categories">
+                        <ul>
+                            <li><a href="index.html" aria-current="page">Home</a></li>
+                            <li><a href="jee.html">JEE</a></li>
+                            <li><a href="neet.html">NEET</a></li>
+                            <li><a href="pcm.html">PCM</a></li>
+                            <li><a href="pcb.html">PCB</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </header>
+
+            <main class="main-content" role="main">
+                <section class="page-title-section" aria-labelledby="welcome-heading">
+                    <h2 id="welcome-heading" class="page-title">Resources</h2>
+                    <p>One website for all your resources</p>
+                </section>
+
+                <section class="content-section" aria-labelledby="course-links-heading">
+                    <h2 id="course-links-heading" class="section-header">Courses <i class="fas fa-arrow-right"></i></h2>
+                    <div class="home-card-grid">
+                        <a href="jee.html" class="home-course-card" aria-label="Navigate to JEE Study Resources">
+                            <h3>JEE</h3>
+                        </a>
+                        <a href="neet.html" class="home-course-card" aria-label="Navigate to NEET Study Resources">
+                            <h3>NEET</h3>
+                        </a>
+                        <a href="pcm.html" class="home-course-card" aria-label="Navigate to PCM NCERT Resources">
+                            <h3>PCM</h3>
+                        </a>
+                        <a href="pcb.html" class="home-course-card" aria-label="Navigate to PCB NCERT Resources">
+                            <h3>PCB</h3>
+                        </a>
+                    </div>
+                </section>
+                 <div class="resources-icons-row">
+                        <a href="" class="">
+                            <div class="resource-icon pyqs-icon">
+                                <div class="monitor">
+                                    <div class="screen"></div>
+                                    <div class="stand"></div>
+                                </div>
+                            </div>
+                            <span class="resource-label">PYQs</span>
+                        </a>
+                        <div class="divider"></div>
+                        <a href="" class="">
+                            <div class="resource-icon sample-paper-icon">
+                                <div class="paper">
+                                    <div class="paper-lines"></div>
+                                    <div class="pencil"></div>
+                                </div>
+                            </div>
+                            <span class="resource-label">Sample paper</span>
+                        </a>
+                        <div class="divider"></div>
+                        <a href="" class="">
+                            <div class="resource-icon notes-icon">
+                                <div class="books-stack">
+                                    <div class="book b1"></div>
+                                    <div class="book b2"></div>
+                                    <div class="book b3"></div>
+                                </div>
+                            </div>
+                            <span class="resource-label">All topics notes</span>
+                        </a>
+                        <div class="divider"></div>
+                        <a href="" class="">
+                            <div class="resource-icon ncert-icon">
+                                <div class="open-book">
+                                    <div class="book-left"></div>
+                                    <div class="book-right"></div>
+                                </div>
+                            </div>
+                            <span class="resource-label">NCERT solution</span>
+                        </a>
+                    </div>
+                </section>
+                <!-- Lower Section - Study Resources -->
+                <section class="lower-section">
+                    <h2 class="study-resources-title">Study Resources</h2>
+                    <p class="study-resources-subtitle">A diverse array of learning materials to enhance your educational journey.</p>
+                    
+                    <div class="study-cards-grid">
+                        <!-- NCERT Solution Card -->
+                        <a href="" class="">
+                            <h3 class="study-card-title">NCERT solution</h3>
+                            <div class="study-card-image ncert-image">
+                                <div class="notebook">
+                                    <div class="notebook-header">Newton's Second Law of Motion</div>
+                                    <div class="notebook-content">
+                                        <div class="text-line"></div>
+                                        <div class="text-line short"></div>
+                                        <div class="diagram"></div>
+                                        <div class="text-line"></div>
+                                        <div class="formula">F = ma</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                        
+                        <!-- Notes Card -->
+                        <a href="" class="">
+                            <h3 class="study-card-title">Notes</h3>
+                            <div class="study-card-image notes-image">
+                                <div class="notes-pages">
+                                    <div class="note-page page1"></div>
+                                    <div class="note-page page2"></div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+    </section>
+          <div class="exam-category-section">
+                        <h2 class="section-title">Exam Category</h2>
+                        <div class="exam-cards-grid">
+                            <!-- NEET Card -->
+                            <a href="neet.html" class="exam-card text-decoration-none">
+                                <div class="exam-card-content">
+                                    <h3 class="exam-card-title">NEET</h3>
+                                    <div class="class-tags">
+                                        <span class="class-tag">class 11</span>
+                                        <span class="class-tag">class 12</span>
+                                    </div>
+                                    <span class="class-tag dropper-tag">Dropper</span>
+                                </div>
+                                <div class="exam-card-icon neet-icon">
+                                    <div class="medical-symbol">
+                                        <div class="caduceus">
+                                            <div class="wings"></div>
+                                            <div class="staff"></div>
+                                            <div class="snakes"></div>
+                                            <div class="capsule"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                            
+                            <!-- JEE Card -->
+                            <a href="neet.html" class="exam-card text-decoration-none">
+                                <div class="exam-card-content">
+                                    <h3 class="exam-card-title">JEE</h3>
+                                    <div class="class-tags">
+                                        <span class="class-tag">class 11</span>
+                                        <span class="class-tag">class 12</span>
+                                    </div>
+                                    <span class="class-tag dropper-tag">Dropper</span>
+                                </div>
+                                <div class="exam-card-icon jee-icon">
+                                    <div class="graph-container">
+                                        <div class="graph-title">Displacement vs. Time</div>
+                                        <div class="graph-content">
+                                            <div class="graph-y-axis"></div>
+                                            <div class="graph-x-axis"></div>
+                                            <div class="graph-line"></div>
+                                            <div class="graph-dots">
+                                                <span class="dot"></span>
+                                                <span class="dot"></span>
+                                                <span class="dot"></span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                            
+                            <!-- School Preparation Card -->
+                            <a href="chapters.html" class="exam-card text-decoration-none">
+                                <div class="exam-card-content">
+                                    <h3 class="exam-card-title">School preparation</h3>
+                                    <div class="class-tags">
+                                        <span class="class-tag">class 11</span>
+                                        <span class="class-tag">class 12</span>
+                                    </div>
+                                    <span class="class-tag">class 10</span>
+                                </div>
+                                <div class="exam-card-icon school-icon">
+                                    <div class="backpack">
+                                        <div class="backpack-body"></div>
+                                        <div class="backpack-pocket"></div>
+                                        <div class="bottle"></div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>    
+            </main>
+        </div>
+    </div>
+</body>
+</html>
